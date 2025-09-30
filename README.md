@@ -1,0 +1,2 @@
+# Primetrade
+ Frontend Developer Intern
